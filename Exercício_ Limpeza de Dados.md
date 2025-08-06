@@ -70,11 +70,6 @@ print(df_limpo.head())
 print(df_limpo.describe())
 print(df_limpo.info())
 
-
-📜 A Licença da Aventura
-
-Este projeto é de código aberto e está sob a Licença MIT. Sinta-se à vontade para explorar, modificar e compartilhar! Para mais detalhes sobre as regras do jogo, confira o arquivo LICENSE.
-
 *🎓 Uma Nota da Aventureira*
 
 Este código é um registro do meu progresso e aprendizado no curso de Imersão de Dados com Python da Alura, servindo como um exemplo prático da aplicação dos primeiros conceitos ensinados. É uma pequena amostra do que se pode conquistar com dedicação e as ferramentas certas!
