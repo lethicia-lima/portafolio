@@ -7,10 +7,10 @@
  Para se juntar a nós nesta jornada de limpeza de dados, você precisará das seguintes ferramentas (também conhecidas como bibliotecas Python):
 
 •
- **pandas*: Nosso mapa e bússola para navegar pelos DataFrames.
+ *pandas*: Nosso mapa e bússola para navegar pelos DataFrames.
 
 •
-**numpy*: Para operações numéricas e para lidar com aqueles NaNs.
+*numpy*: Para operações numéricas e para lidar com aqueles NaNs.
 
 Para equipar-se, basta rodar no seu terminal:
 
