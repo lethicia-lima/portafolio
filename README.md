@@ -1,6 +1,6 @@
-# Exercício: Sistema de Análise de Salários em Tecnologia (Python)
+# Sistema de Análise de Salários em Tecnologia
 
-Este repositório contém o código desenvolvido durante a primeira aula do curso de Python da **Alura**. O script `aula_1_de_python_alura.py` simula a criação de um sistema simples para analisar e classificar os salários da area de tecnologia, abordando conceitos fundamentais da linguagem Python.
+Este repositório contém o código desenvolvido onde o script `aula_1_de_python_alura.py` simula a criação de um sistema simples para analisar e classificar os salários da area de tecnologia, abordando conceitos fundamentais da linguagem Python.
 
 ## 🎯 Objetivo do Script
 
@@ -34,5 +34,5 @@ Para ver o script em ação, você precisa ter o Python instalado em sua máquin
 
 ## 📚 Contexto
 
-Este código é um registro do meu progresso e aprendizado no curso de Python da Alura, servindo como um exemplo prático da aplicação dos primeiros conceitos ensinados.
+Este código é um registro do meu progresso e aprendizado no curso de Python, servindo como um exemplo prático da aplicação dos conceitos ensinados.
 
